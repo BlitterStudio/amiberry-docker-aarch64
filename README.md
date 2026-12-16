@@ -1,5 +1,7 @@
 # amiberry-docker-aarch64
 
+> **Retired.** Amiberry and Amiberry-Lite no longer build with this image. Their CI uses the official `debian:<release>` images and installs the build dependencies in the job (the `build-debian` job in [Amiberry's workflow](https://github.com/BlitterStudio/amiberry/blob/master/.github/workflows/c-cpp.yml) and [Amiberry-Lite's](https://github.com/BlitterStudio/amiberry-lite/blob/master/.github/workflows/c-cpp.yml)). arm64 builds run natively on GitHub's arm64 runners. The image is no longer rebuilt.
+
 A Dockerfile which creates an image with all requirements to cross-compile Amiberry for the `aarch64` platform (e.g. Raspberry Pi 64-bit) on an x86_64 host.
 
 The image is based on Debian and includes all Amiberry dependencies (e.g. SDL2, SDL2-image, etc). Supported Debian versions: `bookworm`, `trixie` (see tags below).
